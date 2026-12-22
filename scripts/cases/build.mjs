@@ -71,6 +71,13 @@ ${ch.shots ? figures(ch.shots) : ''}
 		</section>`).join('');
 }
 
+// Åbne punkter, der skal afklares, før siden er færdig. Skrives som HTML-kommentarer,
+// så de kan ses i kildekoden, men ikke på siden.
+function todoComments(c) {
+	if (!c.todos) return '';
+	return c.todos.map(t => `			<!-- TODO: ${String(t).replace(/--/g, '–')} -->\n`).join('');
+}
+
 function page(c) {
 	const { prev, next } = neighbours(c);
 	const url = `${SITE}/${c.slug}.html`;
@@ -78,7 +85,7 @@ function page(c) {
 
 	const intro = `
 		<section class="cs-sec">
-${c.draft ? `			<div class="cs-draft"><b>Kladde.</b> ${esc(c.draft)}</div>\n` : ''}			<div class="cs-eyebrow">${esc(c.eyebrow)}</div>
+${c.draft ? `			<div class="cs-draft"><b>Kladde.</b> ${esc(c.draft)}</div>\n` : ''}${todoComments(c)}			<div class="cs-eyebrow">${esc(c.eyebrow)}</div>
 			<h2 class="cs-h">${esc(c.headline)}</h2>
 ${c.lede ? `			<p class="cs-lede">${c.lede}</p>` : ''}
 ${c.todo ? `			<p class="cs-todo">${esc(c.todo)}</p>` : ''}
