@@ -462,11 +462,9 @@ export const cases = [
 		external: true,
 	},
 	{
-		// Ikke afklaret endnu (står med vilje ikke på siden): må Capgemini nævnes, og er DFPK (patientkald) en del af casen?
 		slug: 'region-h',
 		name: 'Region Hovedstaden',
 		thumb: 'project-thumb-region-h.png',
-		draft: 'Afventer godkendelse af teksten, og af om Region Hovedstadens navn og logo må bruges.',
 		description: 'Teknisk lead i Scrum-teamet bag en af Region Hovedstadens sundhedsplatforme, først som konsulent og siden gennem Rasmussen Solutions.',
 		tagline: 'Teknisk lead i Scrum-teamet bag en af regionens sundhedsplatforme.',
 		chips: ['Kundecase', 'Sundhed', 'Web'],
@@ -560,10 +558,6 @@ export const cases = [
 		slug: 'ufst',
 		name: 'UFST',
 		thumb: 'project-thumb-ufst.png',
-		draft: 'Afventer godkendelse af teksten, og af om UFST’s navn og logo må bruges.',
-		todos: [
-			'Periode mangler. Arbejdet lå for cirka tre år siden, men årstal er ikke oplyst.',
-		],
 		description: 'Fullstack-udvikling for Udviklings- og Forenklingsstyrelsen (UFST) på Moms One Stop Shop-systemerne OSM og OSM2 med Java, Spring Boot og Vue.js.',
 		tagline: 'Fullstack Java-udvikler på Moms One Stop Shop-systemerne OSM og OSM2.',
 		chips: ['Kundecase', 'Offentlig', 'Web'],
@@ -573,8 +567,8 @@ export const cases = [
 		facts: [
 			['Kunde', 'Udviklings- og Forenklingsstyrelsen'],
 			['Rolle', 'Fullstack Java-udvikler'],
-			['System', 'Moms One Stop Shop (OSM og OSM2)'],
-			['Projekt', 'Over 10 teams, mere end 100 personer'],
+			['Periode', '2019–2021'],
+			['Team', 'Over 10 teams, mere end 100 personer'],
 		],
 		shots: [],
 		noShots: true,
