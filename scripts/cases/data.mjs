@@ -479,6 +479,21 @@ export const cases = [
 		],
 		shots: [],
 		noShots: true,
+		chapters: [
+			{
+				eyebrow: 'Patientkald · 2023–2024',
+				title: 'Differentieret patientkald (DFPK)',
+				body: [
+					'Et almindeligt patientkald fortæller kun personalet, at nogen har trykket på snoren. Med differentieret patientkald vælger patienten selv, hvad kaldet handler om, så personalet ved det, før de går ind på stuen.',
+					'Vi byggede appen til patientens skærm og det API, der sender kaldet videre til hospitalets kaldesystem.',
+				],
+				points: [
+					'<b>Knapper med ikoner:</b> patienten vælger blandt andet smerte, tørst, kvalme, toiletbesøg eller et spørgsmål.',
+					'<b>Kobling til kaldesystemet:</b> API’et sender kaldet videre til det kaldesystem, hospitalet i forvejen bruger.',
+					'<b>Regionens design:</b> appen følger Region Hovedstadens designlinje.',
+				],
+			},
+		],
 		featuresTitle: 'Det, vi lavede',
 		features: [
 			['Arkitektur', 'De tekniske valg og platformens arkitektur.'],
@@ -501,6 +516,7 @@ export const cases = [
 			['Frontend', 'React 18, TypeScript, PrimeReact, React Query'],
 			['Backend', 'C# / .NET, EF Core'],
 			['Database', 'MySQL'],
+			['Patientkald (DFPK)', 'React Native-app, .NET-API med EF Core'],
 			['Drift', 'Azure DevOps, Azure Pipelines'],
 		],
 	},
