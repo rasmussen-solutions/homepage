@@ -71,6 +71,8 @@ ${ch.shots ? figures(ch.shots) : ''}
 		</section>`).join('');
 }
 
+// noShots: true udelader afsnittet med skærmbilleder (kundecases, hvor vi ikke må vise skærmbilleder).
+
 // Åbne punkter, der skal afklares, før siden er færdig. Skrives som HTML-kommentarer,
 // så de kan ses i kildekoden, men ikke på siden.
 function todoComments(c) {
@@ -154,14 +156,14 @@ ${header}
 	<div class="cs-wrap">${intro}
 	</div>
 
-	<section class="cs-gallery">
+${c.noShots ? '' : `	<section class="cs-gallery">
 		<div class="cs-wide">
 			<div class="cs-eyebrow">Skærmbilleder</div>
 			<h2 class="cs-h">${c.shots.length ? 'Sådan ser det ud' : 'Skærmbilleder'}</h2>
 ${shotsHtml(c)}
 		</div>
 	</section>
-
+`}
 	<div class="cs-wrap">${chapters(c)}${features}${process}${stack}
 
 		<div class="cs-cta">
