@@ -12513,20 +12513,23 @@ p.form-messege{
      height:40px;
 }
  .rs-client.rs-sq img{height:58px}
+ .rs-client.rs-lau img{height:44px}
  .rs-client.rs-thin img{height:20px}
  @media (max-width: 1199px){
      .rs-clients-card{width:90%}
      .rs-clients-list{justify-content:center}
      .rs-client img{height:32px}
      .rs-client.rs-sq img{height:46px}
+     .rs-client.rs-lau img{height:36px}
      .rs-client.rs-thin img{height:16px}
 }
  @media (max-width: 767px){
      .rs-clients{bottom:16px}
      .rs-clients-card{padding:10px 14px 12px}
      .rs-clients-label{margin-bottom:8px;text-align:center}
-     .rs-clients-list{gap:10px 20px}
-     .rs-client img{height:24px}
-     .rs-client.rs-sq img{height:36px}
+     .rs-clients-list{gap:10px 16px}
+     .rs-client img{height:22px}
+     .rs-client.rs-sq img{height:32px}
+     .rs-client.rs-lau img{height:25px}
      .rs-client.rs-thin img{height:12px}
 }
