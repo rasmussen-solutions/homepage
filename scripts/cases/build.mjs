@@ -71,6 +71,15 @@ ${ch.shots ? figures(ch.shots) : ''}
 		</section>`).join('');
 }
 
+// noShots: true udelader afsnittet med skærmbilleder (kundecases, hvor vi ikke må vise skærmbilleder).
+
+// Åbne punkter, der skal afklares, før siden er færdig. Skrives som HTML-kommentarer,
+// så de kan ses i kildekoden, men ikke på siden.
+function todoComments(c) {
+	if (!c.todos) return '';
+	return c.todos.map(t => `			<!-- TODO: ${String(t).replace(/--/g, '–')} -->\n`).join('');
+}
+
 function page(c) {
 	const { prev, next } = neighbours(c);
 	const url = `${SITE}/${c.slug}.html`;
@@ -78,7 +87,7 @@ function page(c) {
 
 	const intro = `
 		<section class="cs-sec">
-${c.draft ? `			<div class="cs-draft"><b>Kladde.</b> ${esc(c.draft)}</div>\n` : ''}			<div class="cs-eyebrow">${esc(c.eyebrow)}</div>
+${c.draft ? `			<div class="cs-draft"><b>Kladde.</b> ${esc(c.draft)}</div>\n` : ''}${todoComments(c)}			<div class="cs-eyebrow">${esc(c.eyebrow)}</div>
 			<h2 class="cs-h">${esc(c.headline)}</h2>
 ${c.lede ? `			<p class="cs-lede">${c.lede}</p>` : ''}
 ${c.todo ? `			<p class="cs-todo">${esc(c.todo)}</p>` : ''}
@@ -147,14 +156,14 @@ ${header}
 	<div class="cs-wrap">${intro}
 	</div>
 
-	<section class="cs-gallery">
+${c.noShots ? '' : `	<section class="cs-gallery">
 		<div class="cs-wide">
 			<div class="cs-eyebrow">Skærmbilleder</div>
 			<h2 class="cs-h">${c.shots.length ? 'Sådan ser det ud' : 'Skærmbilleder'}</h2>
 ${shotsHtml(c)}
 		</div>
 	</section>
-
+`}
 	<div class="cs-wrap">${chapters(c)}${features}${process}${stack}
 
 		<div class="cs-cta">
