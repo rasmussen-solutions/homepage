@@ -12463,3 +12463,73 @@ p.form-messege{
  .solutech_pricing2_area.choose_page {
      padding: 0px 0px 70px;
 }
+
+/* Forsiden: kort i bunden af hero med kunder og samarbejdspartnere */
+ .rs-clients{
+     position:absolute;
+     left:0;
+     right:0;
+     bottom:40px;
+     z-index:5;
+     pointer-events:none;
+}
+ .rs-clients-card{
+     width:82%;
+     max-width:1180px;
+     margin:0 auto;
+     padding:14px 28px 18px;
+     background-color:rgba(255,255,255,.84);
+     -webkit-backdrop-filter:blur(10px);
+     backdrop-filter:blur(10px);
+     border:1px solid rgba(255,255,255,.9);
+     border-radius:5px;
+}
+ .rs-clients-label{
+     display:block;
+     margin-bottom:10px;
+     font-size:12px;
+     font-weight:600;
+     letter-spacing:.08em;
+     text-transform:uppercase;
+     color:#0e5ae5;
+}
+ .rs-clients-list{
+     display:flex;
+     align-items:center;
+     justify-content:space-between;
+     flex-wrap:wrap;
+     gap:14px 30px;
+     margin:0;
+     padding:0;
+     list-style:none;
+}
+ .rs-client{
+     flex:none;
+     line-height:0;
+}
+ .rs-client img{
+     display:block;
+     width:auto;
+     height:40px;
+}
+ .rs-client.rs-sq img{height:58px}
+ .rs-client.rs-lau img{height:44px}
+ .rs-client.rs-thin img{height:20px}
+ @media (max-width: 1199px){
+     .rs-clients-card{width:90%}
+     .rs-clients-list{justify-content:center}
+     .rs-client img{height:32px}
+     .rs-client.rs-sq img{height:46px}
+     .rs-client.rs-lau img{height:36px}
+     .rs-client.rs-thin img{height:16px}
+}
+ @media (max-width: 767px){
+     .rs-clients{bottom:16px}
+     .rs-clients-card{padding:10px 14px 12px}
+     .rs-clients-label{margin-bottom:8px;text-align:center}
+     .rs-clients-list{gap:10px 16px}
+     .rs-client img{height:22px}
+     .rs-client.rs-sq img{height:32px}
+     .rs-client.rs-lau img{height:25px}
+     .rs-client.rs-thin img{height:12px}
+}
